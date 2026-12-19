@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.aps
+ipch/
+
+# ビルド出力
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.tlog
+*.log
+
+# 実行時に F2 で保存したスクリーンショット
+Screenshots/
